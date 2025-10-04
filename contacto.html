@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-ao">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width-device-width, inicial-scale=1, maximum-scale=1">
+        <title>Técnologias 3D</title>
+        <link rel="stylesheet" href="css/estilo.css" type="text/css">
+        <link rel="stylesheet" href="css/estiloctt.css" type="text/css">
+        <link rel="hortcut icon" href="img/is.jpg" type="img/x-icon">
+    </head>
+
+    <body>
+
+        <header>
+            <figure>
+                <img src="img/is.jpg" alt="">
+            </figure>
+
+            <h1>Tecnológias 3D</h1>
+            <nav>
+                <ul>
+                    <li> <a href="index.html" class="azulnormal">Inicio</a></li>
+                    <li><a href="funcionamento.html" class="azulnormal" >Funcionamento</a></li>
+                    <li><a href="utilização.html" id="diferente" >Utilização</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section>
+            <form method="POST" action="">
+               <h1>Contacte-nos</h1>
+               <input type="text" class="campos" id="name" name="nome" placeholder="Seu nome" required><br><br>
+
+               <input type="email" class="campos" autocomplete="organization" id="email" name="email" placeholder="Seu email" required><br><br>
+               
+               <textarea id="msg" placeholder="Sua mensagem" required></textarea><br><br>
+
+               <p>Sexo: <input type="radio" name="sexo" value="Masculino">Masculino <input type="radio" name="sexo" value="Feminino">Feminino</p><br>
+
+               <input type="submit" value="Enviar" class="btn">
+
+            </form>
+
+            
+        </section>
+
+        <script>
+            $(document).ready(function () {
+                $("#email").autocomplete({
+                    data:{
+                      "mariobobota23@gmail.com": "https//placehold.it/250*250"
+                    },
+               
+                    limit: 20,
+                    onAutocomplete: function (val) {
+                        alert("Email selecionado");
+                    },
+
+                    minLength: 1,
+                });    
+            });
+        </script>
+
+
+    </body>
+</html>
